@@ -2231,27 +2231,45 @@
 </head>
 <body>
 
-<!-- ── WEIHNACHTEN BANNER ── -->
-<div id="xmasBanner" style="background:linear-gradient(90deg,#1a0f0a,#2b1a10,#1a0f0a);color:#f5f0e8;padding:0.9rem 3rem 0.9rem 1.5rem;font-family:'Lato',sans-serif;position:fixed;top:0;left:0;right:0;z-index:1002;border-bottom:1px solid rgba(184,146,74,0.4)">
-  <div style="max-width:900px;margin:0 auto;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;justify-content:center">
-    <div style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:#b8924a;white-space:nowrap;letter-spacing:0.06em">✦ Öffnungszeiten Weihnachten</div>
-    <div style="display:flex;flex-wrap:wrap;gap:0.5rem 1.4rem;align-items:center;font-size:0.78rem;letter-spacing:0.03em">
-      <span style="color:rgba(245,240,232,0.5);text-decoration:line-through">23. &amp; 24.12. — Geschlossen</span>
-      <span style="color:#f5f0e8"><strong style="color:#b8924a">25. &amp; 26.12.</strong> · 11:30 – 21:00 Uhr <span style="color:rgba(245,240,232,0.55);font-size:0.7rem">(durchgehend)</span></span>
-      <span style="color:#f5f0e8"><strong style="color:#b8924a">27.12.</strong> · 17:00 – 21:00 Uhr <span style="color:rgba(245,240,232,0.55);font-size:0.7rem">(mittags geschlossen)</span></span>
-      <span style="color:#f5f0e8"><strong style="color:#b8924a">31.12.</strong> · 17:00 – 21:00 Uhr <span style="background:rgba(184,146,74,0.2);color:#b8924a;padding:0.1rem 0.4rem;font-size:0.65rem;letter-spacing:0.08em;text-transform:uppercase;border:1px solid rgba(184,146,74,0.4)">Ausgebucht</span></span>
+<!-- ── WEIHNACHTEN POPUP ── -->
+<div id="xmasPopup" style="display:none;position:fixed;inset:0;background:rgba(20,12,6,0.82);z-index:2001;align-items:center;justify-content:center;padding:1.5rem">
+  <div style="background:#fdfaf5;max-width:400px;width:100%;position:relative;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,0.45)">
+    <button onclick="document.getElementById('xmasPopup').style.display='none'" style="position:absolute;top:0.8rem;right:0.8rem;z-index:3;background:rgba(0,0,0,0.4);border:none;font-size:0.85rem;cursor:pointer;color:#fff;line-height:1;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center">✕</button>
+    <div style="height:200px;overflow:hidden;position:relative">
+      <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=800&q=80" alt="Weihnachten" style="width:100%;height:100%;object-fit:cover;object-position:center 40%">
+      <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.1) 40%,#fdfaf5 100%)"></div>
+    </div>
+    <div style="padding:0 2rem 2rem;text-align:center">
+      <span style="font-family:'Lato',sans-serif;font-size:0.6rem;font-weight:700;letter-spacing:0.4em;text-transform:uppercase;color:#b8924a">Öffnungszeiten</span>
+      <h2 style="font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:300;font-style:italic;color:#3a2516;line-height:1.1;margin:0.4rem 0 1.2rem">Weihnachten &amp; Feiertage</h2>
+      <div style="display:flex;flex-direction:column;gap:0;margin-bottom:1.4rem;text-align:left">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(184,146,74,0.18);padding:0.55rem 0">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:#6b5040">23. &amp; 24. Dez.</span>
+          <span style="font-family:'Lato',sans-serif;font-size:0.78rem;font-weight:700;color:#c0392b">Geschlossen</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(184,146,74,0.18);padding:0.55rem 0">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:#3a2516"><strong>25. &amp; 26. Dez.</strong></span>
+          <span style="font-family:'Lato',sans-serif;font-size:0.78rem;font-weight:700;color:#9a7a48">11:30 – 21:00 Uhr <span style="font-weight:400;color:#9a7a48;font-size:0.68rem">(durchgehend)</span></span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid rgba(184,146,74,0.18);padding:0.55rem 0">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:#3a2516">27. Dez.</span>
+          <span style="font-family:'Lato',sans-serif;font-size:0.78rem;font-weight:700;color:#9a7a48">17:00 – 21:00 Uhr <span style="font-weight:400;color:#9a7a48;font-size:0.68rem">(mittags zu)</span></span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;padding:0.55rem 0">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:#3a2516">31. Dez.</span>
+          <span style="font-family:'Lato',sans-serif;font-size:0.78rem;font-weight:700;color:#9a7a48">17:00 – 21:00 Uhr &nbsp;<span style="background:rgba(184,146,74,0.15);color:#9a7a48;padding:0.1rem 0.4rem;font-size:0.6rem;letter-spacing:0.07em;text-transform:uppercase;border:1px solid rgba(184,146,74,0.35)">Ausgebucht</span></span>
+        </div>
+      </div>
+      <button onclick="document.getElementById('xmasPopup').style.display='none'" style="width:100%;background:linear-gradient(135deg,#b8924a,#8a6a30);color:#fff;border:none;padding:0.85rem 2rem;font-family:'Cormorant Garamond',serif;font-size:1rem;letter-spacing:0.08em;cursor:pointer">Schließen</button>
     </div>
   </div>
-  <button onclick="document.getElementById('xmasBanner').style.display='none';document.body.style.paddingTop='0'" style="position:absolute;right:0.75rem;top:50%;transform:translateY(-50%);background:none;border:none;color:rgba(245,240,232,0.45);font-size:1.1rem;cursor:pointer;line-height:1;padding:0.3rem">✕</button>
 </div>
 <script>
-(function(){
-  var b = document.getElementById('xmasBanner');
-  var hide = new Date(2027, 0, 1); // 1. Januar 2027
-  if(new Date() >= hide){ b.style.display='none'; return; }
-  document.body.style.paddingTop = b.offsetHeight + 'px';
-  window.addEventListener('resize', function(){ if(b.style.display!=='none') document.body.style.paddingTop = b.offsetHeight+'px'; });
-})();
+  document.addEventListener('DOMContentLoaded', function(){
+    if(new Date() < new Date(2027,0,1)){
+      setTimeout(function(){ document.getElementById('xmasPopup').style.display='flex'; }, 800);
+    }
+  });
 </script>
 
 <!-- ── NAVIGATION ── -->
