@@ -2475,14 +2475,11 @@
     <p style="margin-top:1.4rem;text-align:center;display:flex;flex-wrap:wrap;gap:0.6rem;justify-content:center">
       <a class="menu-pdf-link menu-pdf-de" href="speisekarte-2026.pdf" target="_blank">Speisekarte als PDF ansehen ↗</a>
       <a class="menu-pdf-link menu-pdf-en" href="speisekarte-2026-en.pdf" target="_blank">View the full menu as a PDF ↗</a>
-      <a class="menu-pdf-link menu-pdf-de" href="wildgerichte.pdf" target="_blank">Wild &amp; Gänsekarte ↗</a>
-      <a class="menu-pdf-link menu-pdf-en" href="wildgerichte.pdf" target="_blank">Wild &amp; Goose Menu ↗</a>
     </p>
   </div>
 
   <div class="menu-tabs" role="tablist">
-    <button class="menu-tab seasonal active" onclick="switchTab('wild', this)" data-en="Wild &amp; Goose">Wild Gerichte</button>
-    <button class="menu-tab" onclick="switchTab('mittag', this)">Mittagskarte</button>
+    <button class="menu-tab active" onclick="switchTab('mittag', this)">Mittagskarte</button>
     <button class="menu-tab" onclick="switchTab('vorspeisen', this)">Vorspeisen &amp; Suppen</button>
     <button class="menu-tab" onclick="switchTab('steaks', this)">Steaks</button>
     <button class="menu-tab" onclick="switchTab('fleisch', this)">Lamm · Hähnchen · Schwein</button>
@@ -2498,7 +2495,7 @@
   <!-- MITTAGSKARTE -->
   <!-- PFIFFERLINGE -->
 
-  <div class="menu-panel" id="panel-mittag">
+  <div class="menu-panel active" id="panel-mittag">
     <div class="menu-category">
       <h3 class="menu-cat-title" data-en="Lunch Menu">Mittagskarte</h3>
       <p style="text-align:center;color:var(--gold);font-size:0.95rem;margin:-0.5rem 0 1rem;letter-spacing:0.04em;" data-en="Saturday · 12:00 – 2:30 pm">Samstag · 12:00 – 14:30 Uhr</p>
@@ -2695,27 +2692,6 @@
       </div>
     </div>
     <div class="menu-note" data-en="A side salad is served with all these dishes.">Zu diesen Gerichten servieren wir einen Beilagensalat.</div>
-  </div>
-
-  <!-- WILD GERICHTE -->
-  <div class="menu-panel active" id="panel-wild">
-    <div class="menu-category">
-      <div style="text-align:center;margin-bottom:0.6rem">
-        <span class="section-label" data-en="Currently in Season">Aktuell zur Saison</span>
-        <h3 class="menu-cat-title" style="font-size:1.6rem;margin-bottom:0.3rem" data-en="Wild &amp; Goose Season">Wild &amp; Gänsesaison</h3>
-      </div>
-      <div class="menu-cat-divider"></div>
-      <div class="menu-items-grid">
-        <div class="menu-item"><div class="menu-item-left"><div class="menu-item-name" data-en="Roast Goose Leg">Gänsekeule</div><div class="menu-item-desc" data-en="port wine sauce · red cabbage · dumplings · pear with cranberries">Portweinsauce · Rotkohl · Klöße · Birne mit Preiselbeeren</div></div><span class="menu-item-price">33,90 €</span></div>
-        <div class="menu-item"><div class="menu-item-left"><div class="menu-item-name" data-en="Roast Goose Breast">Gänsebrust</div><div class="menu-item-desc" data-en="port wine sauce · red cabbage · dumplings · pear with cranberries">Portweinsauce · Rotkohl · Klöße · Birne mit Preiselbeeren</div></div><span class="menu-item-price">33,90 €</span></div>
-        <div class="menu-item"><div class="menu-item-left"><div class="menu-item-name" data-en="Venison Goulash">Rehgulasch</div><div class="menu-item-desc" data-en="fine game sauce · spätzle · cranberries">Feine Wildsauce · Spätzle · Preiselbeeren</div></div><span class="menu-item-price">24,90 €</span></div>
-      </div>
-    </div>
-    <div class="menu-note" data-en="A side salad is served with all these dishes.">Zu diesen Gerichten servieren wir einen Beilagensalat.</div>
-    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.8rem;margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid rgba(184,146,74,0.18)">
-      <p style="font-size:0.78rem;color:var(--text);font-style:italic;margin:0" data-en="Seasonal — available in limited quantities. Advance orders welcome by phone.">Saisonal — begrenzt verfügbar. Vorbestellung telefonisch möglich.</p>
-      <a href="wildgerichte.pdf" target="_blank" style="font-family:'Lato',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(184,146,74,0.5);padding:0.4rem 1rem;text-decoration:none;border-radius:2px;white-space:nowrap" data-en="↓ Menu Card PDF">↓ Karte als PDF</a>
-    </div>
   </div>
 
   <!-- GRILL -->
@@ -3996,7 +3972,6 @@
     {s:'button[onclick*="vorspeisen"]',  de:'Vorspeisen &amp; Suppen',   en:'Starters &amp; Soups'},
     {s:'button[onclick*="steaks"]',      de:'Steaks',                en:'Steaks'},
     {s:'button[onclick*="fleisch"]',     de:'Lamm · Hähnchen · Schwein', en:'Lamb · Chicken · Pork'},
-    {s:'button[onclick*="wild"]',         de:'Wild Gerichte',              en:'Wild &amp; Goose'},
     {s:'button[onclick*="grill"]',       de:'Grill',                     en:'Grill Specialities'},
     {s:'button[onclick*="fisch"]',       de:'Frischer Fisch',            en:'Fresh Fish'},
     {s:'button[onclick*="senioren"]',    de:'Klein &amp; Fein',          en:'Small &amp; Fine'},
